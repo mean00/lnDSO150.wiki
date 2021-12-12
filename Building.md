@@ -1,0 +1,24 @@
+You 'll need make, cmake and a toolchain for your target arm/riscv
+I'd suggest using arm-gcc-2020q4 for arm
+
+1- Edit platform config to give the path to the toolchain
+2- Edit mcuSelect.cmake to select your chip
+
+If you are using the default chip (STM32F103) the settings are : 
+        SET(LN_ARCH            "ARM" CACHE INTERNAL "")
+        SET(LN_MCU             "M3"  CACHE INTERNAL "")
+        SET(LN_MCU_FLASH_SIZE  128   CACHE INTERNAL "")
+        SET(LN_MCU_RAM_SIZE    20    CACHE INTERNAL "")
+Dont enable picolibc if you dont have it installed
+
+You can also set LN_MCU_SPEED to overclock/underclock the MCU
+For example : 
+SET(LN_MCU_SPEED 96000000  CACHE INTERNAL "")
+
+then the usual :
+mkdir build && cd build && cmake .. && make
+
+The result will be an elf file with the name along lnDSO_M3_mod_hstep_72M.elf
+
+If need be, convert it to a bin file 
+arm-none-eabi-objcopy -Obinary thefile.elf thefile.bin
