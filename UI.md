@@ -1,0 +1,4 @@
+- Long Press on **Volt** => AutoSetup
+- Long Press on **Rotary encoder** => Menu (to invert rotarty encoder for example)
+- Short Press on **Volt/Time/..** => Select
+- 2nd Short Press will go the alternate menu Trigger => trigger value, ...
