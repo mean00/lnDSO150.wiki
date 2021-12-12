@@ -3,8 +3,11 @@
 You 'll need make, cmake and a toolchain for your target (arm or riscv)
 I'd suggest using arm-gcc-2020q4 for arm, from here [xpack](https://github.com/xpack-dev-tools/arm-none-eabi-gcc-xpack/releases)
 
-1- Edit platform config to give the path to the toolchain
-2- Edit mcuSelect.cmake to select your chip
+## 1- Edit platform config 
+Give the path to the toolchain
+
+## 2- Edit mcuSelect.cmake 
+Select your chip
 
 If you are using the default chip (STM32F103) the settings are : 
 
@@ -23,7 +26,7 @@ For example :
 
         SET(LN_MCU_SPEED 96000000  CACHE INTERNAL "")
 
-then the usual :
+## 3- build
 
         mkdir build && cd build && cmake .. && make
 
