@@ -1,1 +1,3 @@
-Welcome to the lnDSO150 wiki!
+# Index
+* [Small Hardware modification](HwModification)
+* [Building](Building)
