@@ -1,5 +1,6 @@
-The vanilla DS0150 is using the same pins to send data to the screen and to control the rotary encoder, exclusively
-The problem is that if you miss one rotarty event, you'll miss the rotation altogether, hence the poor reponsiveness of the unit
+The vanilla DS0150 is using the same pins to send data to the screen and to control the rotary encoder, exclusively/
+
+The problem is that if you miss one rotary event, you'll miss the rotation altogether, hence the poor reponsiveness of the unit
 
 There is a very simple modification to do to make it much better : 
 - Cut the 2 dupont below the 2 left pins of the daughter board
@@ -9,4 +10,4 @@ That way we wont miss rotary event whatever the screen is doing
 
 The change is just the 2 yellow wires, ignore the rest.
 
-![screenshot](assets/web/vf103_pcb.jpg?raw=true "front")
+![screenshot](https://github.com/mean00/lnDSO150/blob/master/assets/web/vf103_pcb.jpg?raw=true "front")
