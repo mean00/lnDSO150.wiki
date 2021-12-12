@@ -6,3 +6,7 @@ There is a very simple modification to do to make it much better :
 - Connect them to PB14/PB15
 
 That way we wont miss rotary event whatever the screen is doing
+
+The change is just the 2 yellow wires, ignore the rest.
+
+![screenshot](assets/web/vf103_pcb.jpg?raw=true "front")
