@@ -38,7 +38,7 @@ convert the elf to bin if needed
 ## Reverting to vanilla/stock formware (STLink v2)
 Download firmware from jyetech and unzip it
 
-Power the board through SWD, dont switch it on !
+Power the board through SWD, or power it on normally without 3.3v on the SWD interface, not both!
 
 `st-flash --format ihex write 113-15001-064.hex`
 
