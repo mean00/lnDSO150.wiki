@@ -1,7 +1,7 @@
 
 # DFU mode
-
-You must have a bootloader and a USB connector plugin
+DFU update enables you to update the lnDSO150 firmware simply over USB.
+You must have a version with a bootloader (i.e. not a unit with a CH32F103) and a USB connector plugin
 
 
 # Enter DFU
