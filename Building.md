@@ -26,6 +26,8 @@ For example :
 
         SET(LN_MCU_SPEED 96000000  CACHE INTERNAL "")
 
+/!\ With a STM32F103 chip, if you are not using a 72Mhz clock, you'll loose USB /!\
+
 ## 3- build
 
         mkdir build && cd build && cmake .. && make
