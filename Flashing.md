@@ -20,7 +20,7 @@ If you have a bootloader installed and the usb setup you can use dfu-util to upd
 You'll have to replace /dev/XXXX by the port the blackmagic is connected to
 
 Power on/power off and flash the bootloader code (if applica
-`arm-none-eabi-gdb -ex "target extended-remote /dev/XXXXX" -ex "monitor swdp_scan" -ex "attach 1" -ex "mon option erase" -ex "load Dso150.elf" -ex "compare-sections" -ex "set confirm off" -ex "file bootloader.elf"`
+`arm-none-eabi-gdb -ex "target extended-remote /dev/XXXXX" -ex "monitor swdp_scan" -ex "attach 1" -ex "mon option erase" -ex "load bootloader.elf" -ex "compare-sections" -ex "set confirm off" -ex "file bootloader.elf"`
 
 `arm-none-eabi-gdb -ex "target extended-remote /dev/XXXXX" -ex "monitor swdp_scan" -ex "attach 1" -ex "mon option erase" -ex "load Dso150.elf" -ex "compare-sections" -ex "set confirm off" -ex "file Dso150.elf"`
 
