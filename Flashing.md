@@ -11,6 +11,7 @@ The bootloader is also able to do DFU update *IF* you have the usb setup.
 # DFU update
 
 If you have a bootloader installed and the usb setup you can use dfu-util to update the main application
+
 ` dfu-util -d 1d50:6021  -s 0x08002000:leave -D xxxxx.bin `
 
 
