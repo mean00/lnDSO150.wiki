@@ -3,5 +3,5 @@
 * [Small Hardware modification](HwModification)
 * [Building](Building)
 * [Flashing](Flashing)
-* [DFUpdate](DFUUpdate)
+* [Updating the fw over USB (DFU)](DFUUpdate)
 * [UI](UI)
