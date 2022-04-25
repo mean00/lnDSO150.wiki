@@ -29,6 +29,7 @@ Take the **stlink-1.6.1-x86_64-w64-mingw32.zip** version if you are running a re
 Fetch the 2 binaries for you (probably stm32f1 bootloader and app) then :
 
 `st-flash write bootloader.bin     0x8000000`
+
 `st-flash write dso.bin            0x8002000`
 
 ## Reverting to vanilla/stock formware (STLink v2)
