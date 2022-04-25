@@ -1,1 +1,7 @@
-TBD
+It's relatively easy to add usb support to the DSO150
+You'll need a micro usb breakout board and a few resistors
+- 2 x 22 Ohm
+- 1 x 1.5 kOhm (or about)
+
+Then connect ground/D+/D- to the breakout board 
+![USB](https://github.com/mean00/lnDSO150/blob/master/wiki/usb2.jpg)
