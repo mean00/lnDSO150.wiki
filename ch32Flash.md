@@ -25,13 +25,3 @@ Fetch the 2 binaries for you (probably stm32f1 bootloader and app) then :
 `st-flash write ch32DSO.bin     0x8000000`
 
 
-## Reverting to vanilla/stock formware (STLink v2)
-Download firmware from jyetech and unzip it
-
-Power the board through SWD, or power it on normally without 3.3v on the SWD interface, not both!
-
-`st-flash --format ihex write 113-15001-064.hex`
-
-(replace the xxxx.hex by the correct name)
-
-You shouldnt have issue with serial number as we dont modify the e2prom, but i'm not 100% sure
