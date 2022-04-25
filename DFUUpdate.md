@@ -7,7 +7,7 @@ You must have a version with a bootloader (i.e. not a unit with a CH32F103) and 
 # Entering DFU
 
 When in DFU mode, the screen will display a USB logo with a small animated circle.
-
+![Rotary1](https://github.com/mean00/lnDSO150/blob/master/wiki/dfu_screen.jpg)
 There are 3 ways to enter DFU : 
 - Automatically: If the firmware is detected as being corrupted you'll go automatically to DFU
 - DFU-util will reboot the DSO into DFU mode
