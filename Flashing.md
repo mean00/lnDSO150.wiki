@@ -1,5 +1,5 @@
 
-/!\ If you have a clone with a CH32F103, use  [the CH32 flash setup ](ch32Flash) /!\
+/!\ If you have a clone with a CH32F103, use  [the CH32 flash setup ](Clones-based-on-ch32(-FNIRSI)) /!\
 
 # Introduction
 There are 2 executables to flash through SWD / Serial:
