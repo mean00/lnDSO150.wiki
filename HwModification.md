@@ -11,7 +11,13 @@ There is a very simple modification to do to make it much better :
 
 That way we wont miss rotary event whatever the screen is doing
 
-The change is just the 2 yellow wires, ignore the rest.
+Option 1 : Solder on the rotary encoder itself
+------------
 
 ![screenshot](https://github.com/mean00/lnDSO150/blob/master/wiki/rot2b.jpg?raw=true "front")
+
+Option 2 : Solder on connector
+------------
+
+
 ![screenshot](https://github.com/mean00/lnDSO150/blob/master/wiki/rot3.jpg?raw=true "front")
