@@ -20,7 +20,7 @@ Reboot, you should see the splash screen
 Download the stlink utilities ( as of now https://github.com/stlink-org/stlink/releases/tag/v1.6.1 )
 Take the **stlink-1.6.1-x86_64-w64-mingw32.zip** version if you are running a recent windows (64 bits).
 
-Fetch the 2 binaries for you (probably stm32f1 bootloader and app) then :
+Fetch the ch32 binary and flash it (there is no bootloader with that version ,you'll have to reflash it for updating)
 
 `st-flash write ch32DSO.bin     0x8000000`
 
