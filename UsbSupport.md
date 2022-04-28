@@ -1,4 +1,5 @@
 It's relatively easy to add usb support to the DSO150
+
 /!\ Dont do it on FNIRSI board, you'll lose the OK and Trigger button /!\
 
 You'll need a micro usb breakout board and a few resistors
