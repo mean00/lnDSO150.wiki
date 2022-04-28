@@ -1,6 +1,6 @@
 # Index
 * [Supported Boards](SupportedBoards)
-* [Rotary Encoder : Small Hardware modification](HwModification)
+* [Rotary-Encode-mod-(mandatory)](Rotary-Encode-mod-(mandatory))
 * [(Optional) USB support](UsbSupport)
 * [Building](Building)
 * [Flashing](Flashing)
