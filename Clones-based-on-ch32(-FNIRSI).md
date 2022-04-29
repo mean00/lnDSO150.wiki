@@ -1,7 +1,9 @@
 
 # Introduction
 Some clones (FNIRSI clone for example) are slightly different compared to the original Jyetech version
+
 1- They use a CH32F103 chip instead of stm32F103. It has only has 64 kB of flash, so no booloader, no DFU update and no fancy graphics
+
 2- The buttons are wired slightly differently (PA11/PA12 for Ok/Trigger)
 
 
