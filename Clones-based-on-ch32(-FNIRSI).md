@@ -37,6 +37,7 @@ Fetch the ch32 binary and flash it (there is no bootloader with that version ,yo
 
 `st-flash write ch32DSO.bin     0x8000000`
 
+**It will flash very slowly !**
 
 ## If you are stuck on the calibration press OK screen
 You picked the wrong firmware
