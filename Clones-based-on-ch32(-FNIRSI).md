@@ -10,7 +10,17 @@ Some clones (FNIRSI clone for example) are slightly different compared to the or
 You'll have to replace /dev/XXXX by the port the blackmagic is connected to
 
 
-`arm-none-eabi-gdb -ex "target extended-remote /dev/XXXXX" -ex "monitor swdp_scan" -ex "attach 1" -ex "mon option erase" -ex "load ch32DSO150.elf" -ex "compare-sections" -ex "set confirm off" -ex "file ch32DSO150.elf"`
+First step is to erase the whole flash and remove rdp. 
+
+For that one it may be better to NOT power the DSO as usual and just connect GND+SWDIO/SWDCLK+VCC to the blackmagic (the MCU will be powered by the BlackMagic)
+
+`arm-none-eabi-gdb -ex "target extended-remote /dev/XXXXX" -ex "monitor swdp_scan" -ex "attach 1" -ex "mon option erase" ` 
+
+Power cycle.
+
+Now you can power it anyway you want
+
+`arm-none-eabi-gdb -ex "target extended-remote /dev/XXXXX" -ex "monitor swdp_scan" -ex "attach 1"  -ex "load ch32DSO150.elf" -ex "compare-sections" -ex "set confirm off" -ex "file ch32DSO150.elf"`
 
 Reboot, you should see the splash screen
 
@@ -25,3 +35,5 @@ Fetch the ch32 binary and flash it (there is no bootloader with that version ,yo
 `st-flash write ch32DSO.bin     0x8000000`
 
 
+## If you are stuck on the calibration press OK screen
+You picked the wrong firmware
