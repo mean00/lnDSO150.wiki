@@ -13,10 +13,19 @@ The bootloader is also able to do DFU update *IF* you have the usb setup.
 
 You'll have to replace /dev/XXXX by the port the blackmagic is connected to
 
-Power on/power off and flash the bootloader code (if applica
-`arm-none-eabi-gdb -ex "target extended-remote /dev/XXXXX" -ex "monitor swdp_scan" -ex "attach 1" -ex "mon option erase" -ex "load bootloader.elf" -ex "compare-sections" -ex "set confirm off" -ex "file bootloader.elf"`
+First step is to erase the whole flash and remove rdp. 
 
-`arm-none-eabi-gdb -ex "target extended-remote /dev/XXXXX" -ex "monitor swdp_scan" -ex "attach 1" -ex "mon option erase" -ex "load Dso150.elf" -ex "compare-sections" -ex "set confirm off" -ex "file Dso150.elf"`
+For that one it may be better to NOT power the DSO as usual and just connect GND+SWDIO/SWDCLK+VCC to the blackmagic (the MCU will be powered by the MCU)
+`arm-none-eabi-gdb -ex "target extended-remote /dev/XXXXX" -ex "monitor swdp_scan" -ex "attach 1" -ex "mon option erase" 
+
+Power cycle.
+
+Now you can power it anyway you want
+
+Flash the bootloader code
+`arm-none-eabi-gdb -ex "target extended-remote /dev/XXXXX" -ex "monitor swdp_scan" -ex "attach 1" -ex "load bootloader.elf" -ex "compare-sections" -ex "set confirm off" -ex "file bootloader.elf"`
+
+`arm-none-eabi-gdb -ex "target extended-remote /dev/XXXXX" -ex "monitor swdp_scan" -ex "attach 1"  -ex "load Dso150.elf" -ex "compare-sections" -ex "set confirm off" -ex "file Dso150.elf"`
 
 Reboot, you should see the splash screen
 
