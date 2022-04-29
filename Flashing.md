@@ -16,7 +16,8 @@ You'll have to replace /dev/XXXX by the port the blackmagic is connected to
 First step is to erase the whole flash and remove rdp. 
 
 For that one it may be better to NOT power the DSO as usual and just connect GND+SWDIO/SWDCLK+VCC to the blackmagic (the MCU will be powered by the MCU)
-`arm-none-eabi-gdb -ex "target extended-remote /dev/XXXXX" -ex "monitor swdp_scan" -ex "attach 1" -ex "mon option erase" 
+
+`arm-none-eabi-gdb -ex "target extended-remote /dev/XXXXX" -ex "monitor swdp_scan" -ex "attach 1" -ex "mon option erase" ` 
 
 Power cycle.
 
