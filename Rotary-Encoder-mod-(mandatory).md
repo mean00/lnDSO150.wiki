@@ -1,18 +1,12 @@
-The vanilla DS0150 is using the same pins to send data to the screen and to control the rotary encoder, exclusively/
+The vanilla DSO150 is using the same pins to send data to the screen and to read the rotary encoder.
+The pins are reconfigured on the fly from input to output and back depending on the usage.
 
-The problem is that if you miss one rotary event, you'll miss the rotation altogether, hence the poor reponsiveness of the unit
+It means that if the screen is being refreshed, some rotary events are missed or delayed.
+That will make the rotary encoder feels unresponsive.
 
-There is a very simple modification to do to make it much better : Connect them to PB14/PB15
+There is a very simple modification to do to make it much better : Connect them to PB14/PB15, which are not used.
+That way we wont miss rotary event whatever the screen is doing and we can use plain pin interrupts
 
-That way we wont miss rotary event whatever the screen is doing
-
-Option 1 : Solder on the rotary encoder itself
-------------
+**You have to cut the rotary pins to deconnect them from the screen else you'll get noise from the LCD**
 
 ![screenshot](https://github.com/mean00/lnDSO150/blob/master/wiki/rot2b.jpg?raw=true "front")
-
-Option 2 : Solder on connector
-------------
-
-
-![screenshot](https://github.com/mean00/lnDSO150/blob/master/wiki/rot3.jpg?raw=true "front")
