@@ -17,4 +17,5 @@ You have 2 options :
 
 - Cut below the top left and top right pins on the rotary encoder itself to separate it from the PCB tracks
 
+(the other wires are for the debug interface)
 ![screenshot](https://github.com/mean00/lnDSO150/blob/master/wiki/rot3.jpg?raw=true "front")
