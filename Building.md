@@ -6,32 +6,31 @@ I'd suggest using arm-gcc-2020q4 for arm, from here [xpack](https://github.com/x
 ## 1- Edit platform config 
 Give the path to the toolchain
 
-## 2- Edit mcuSelect.cmake 
-Select your chip
+## 2- Build options
 
-If you are using the default chip (STM32F103) the settings are : 
+- USE_SMALLFOOTPRINT : built to fit in 64k. that will remove bootloader, USB and fancy graphics
+- USE_FNIRSI_BUTTON  : Use the pin layout of the FNIRSI style clone, they differ slightly
+- USE_GD32F3         : Build for GD32F303 
+- USE_ROTARY_FULL_STEP : If the rotary encoder takes 2 steps to move, rebuild with that enabled
+- USE_USB            : Enable USB support (it's not used much for now, except for DFU runtime)
 
-        SET(LN_ARCH            "ARM" CACHE INTERNAL "")
+The default is USE_USB
 
-        SET(LN_MCU             "M3"  CACHE INTERNAL "")
-
-        SET(LN_MCU_FLASH_SIZE  128   CACHE INTERNAL "")
-
-        SET(LN_MCU_RAM_SIZE    20    CACHE INTERNAL "")
+## 3- Fine tune  mcuSelect.cmake
 
 Don't enable picolibc if you dont have it installed
 
-You can also set LN_MCU_SPEED to overclock/underclock the MCU
+You can  set LN_MCU_SPEED to overclock/underclock the MCU
 For example : 
 
         SET(LN_MCU_SPEED 96000000  CACHE INTERNAL "")
 
 /!\ With a STM32F103 chip, if you are not using a 72Mhz clock, you'll loose USB /!\
 
-## 3- build
+## 4- build
 
         mkdir build && cd build && cmake .. && make
 
 The result will be : 
 - an elf file with the name along lnDSO_M3_mod_hstep_72M.elf
-- a bin file such as lnDSO_M3_mod_hstep_72M_USB.elf.checksumed.bin 
+- a bin file such as lnDSO_M3_mod_hstep_72M_USB.elf.checksumed.bin (mainly for DFU)
