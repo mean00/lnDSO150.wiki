@@ -15,6 +15,6 @@ You have 2 options :
 
 ![screenshot](https://github.com/mean00/lnDSO150/blob/master/wiki/rot2b.jpg?raw=true "front")
 
-- Cut the top left and top right on the rotary encoder itself
+- Cut below the top left and top right pins on the rotary encoder itself to separate it from the PCB tracks
 
 ![screenshot](https://github.com/mean00/lnDSO150/blob/master/wiki/rot3.jpg?raw=true "front")
