@@ -14,7 +14,11 @@ Give the path to the toolchain
 - USE_ROTARY_FULL_STEP : If the rotary encoder takes 2 steps to move, rebuild with that enabled
 - USE_USB            : Enable USB support (it's not used much for now, except for DFU runtime)
 
-The default is USE_USB
+The default is USE_USB, which is fine for original DSO150.
+For the FINRSI clone, use:
+
+`Use -DUSE_FNIRSI_BUTTON -DUSE_SMALLFOOTPRINT` 
+
 
 ## 3- Fine tune  mcuSelect.cmake
 
