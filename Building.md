@@ -18,7 +18,7 @@ The default is USE_USB, which is fine for original DSO150.
 
 For the FINRSI clone, use:
 
-`Use -DUSE_FNIRSI_BUTTON=True -DUSE_SMALLFOOTPRINT=True` 
+`cmake -DUSE_FNIRSI_BUTTON=True -DUSE_SMALLFOOTPRINT=True ..` 
 
 
 ## 3- Fine tune  mcuSelect.cmake
