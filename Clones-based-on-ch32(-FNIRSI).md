@@ -12,6 +12,7 @@ Some clones (FNIRSI clone for example) are slightly different compared to the or
 You'll have to replace /dev/XXXX by the port the blackmagic is connected to
 
 **You need a very recent version of the blackmagic firmware else it will NOT work**
+
 ** Dont connect the reset pin / dont use it **
 
 First step is to erase the whole flash and remove rdp. 
