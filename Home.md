@@ -6,3 +6,4 @@
 * [Flashing](Flashing)
 * [Updating the fw over USB (DFU)](DFUUpdate)
 * [UI](UI)
+* [Simple python app](pyapp)
