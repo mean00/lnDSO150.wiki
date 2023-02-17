@@ -6,7 +6,7 @@ That simple app is talking to the DSO over usb, so you must connect the D+/D-/GN
 This is very easy todo, two pads are available and clearly labeled on the PCB.
 They are just below the STM32F1 mcu.
 
-**The FNIRSI style PCBS are using those pins to detect the AC/DC/GND position. You cannot use usb on those**
+**The FNIRSI style PCBS are using those pins for button management. You cannot use usb on those**
 
 To start the demo app, go to  python_usb_control/graphical_py_app
 and  run python3 pyDSO.py
