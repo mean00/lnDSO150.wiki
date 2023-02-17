@@ -3,8 +3,10 @@
 The source code contains a very simple python app to control and dump the DSO screen.
 
 That simple app is talking to the DSO over usb, so you must connect the D+/D-/GND pins to a micro-usb header.
-This is very easy todo, two pads are available and clearly labeled on the PCB.
-They are just below the STM32F1 mcu.
+This is very easy todo, two pads are available and clearly labeled on the PCB. 
+They are located just below the STM32F1 mcu.
+You'll need to add a couple of resistors.
+Please see [UsbSupport](UsbSupport)
 
 **The FNIRSI style PCBS are using those pins for button management. You cannot use usb on those**
 
