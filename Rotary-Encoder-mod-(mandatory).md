@@ -7,16 +7,12 @@ That will make the rotary encoder feels unresponsive.
 There is a very simple modification to do to make it much better : Connect them to PB14/PB15, which are not used.
 That way we wont miss rotary event whatever the screen is doing and we can use plain pin interrupts
 
-**You have to disconnect the rotary pins from PCB, else  you'll get noise from the LCD **
-( it is easy to revert if you want to)
+This is the simplest way to do it 
 
-You have 2 options : 
-- Cut the 2 left riser pin
 
-![screenshot](https://github.com/mean00/lnDSO150/blob/master/wiki/rot2b.jpg?raw=true "front")
+![screenshot](https://github.com/mean00/lnDSO150/blob/master/wiki/dso_usb3.png?raw=true "usb")
 
-- Cut below the top left and top right pins on the rotary encoder itself to separate it from the PCB tracks
+Move away R5 and R6, so that you can revert the modification by putting them back (they are 1kOhms resistors)
+Connect them to PB14/PB16
 
-(the other wires are for the debug interface)
-
-![screenshot](https://github.com/mean00/lnDSO150/blob/master/wiki/rot3.jpg?raw=true "front")
+If you use the small PCB to hold the rotary encoder, the pins to connect are the Two on the **left**.
