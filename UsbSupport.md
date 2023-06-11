@@ -7,4 +7,4 @@ You'll need a micro usb breakout board and a few resistors
 - 1 x 1.5 kOhm (or about)
 
 Then connect ground/D+/D- to the breakout board 
-![USB](https://github.com/mean00/lnDSO150/blob/master/wiki/usb2.jpg)
+![USB](https://github.com/mean00/lnDSO150/blob/master/wiki/usb2.png)
