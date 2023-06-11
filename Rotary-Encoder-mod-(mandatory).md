@@ -8,7 +8,7 @@ There is a very simple modification to do to make it much better : Connect them 
 That way we wont miss rotary event whatever the screen is doing and we can use plain pin interrupts
 
 ## Simplest way
-This is using the rotary encoder directly solder to the main board (without the riser PCB)
+This is using the rotary encoder directly soldered to the main board (without the riser PCB)
 
 
 ![screenshot](https://github.com/mean00/lnDSO150/blob/master/wiki/dso_usb3.png?raw=true "usb")
