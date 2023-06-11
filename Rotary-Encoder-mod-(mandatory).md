@@ -13,8 +13,8 @@ This is using the rotary encoder directly solder to the main board (without the 
 
 ![screenshot](https://github.com/mean00/lnDSO150/blob/master/wiki/dso_usb3.png?raw=true "usb")
 
-Move away R5 and R6, so that you can revert the modification by putting them back (they are 1kOhms resistors)
-Connect the rotary encoder to PB14/PB15 (if it is inverted, you can do swap it later in the software)
+Move away R5 and R6 (either push them up a bit like on the pic or remove them altogether)
+Connect the rotary encoder to PB14/PB15 (if it is inverted, you can swap it later in the software)
 
 
 **Warning**
