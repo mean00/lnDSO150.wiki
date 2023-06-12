@@ -8,3 +8,5 @@ You'll need a micro usb breakout board and a few resistors
 
 Then connect ground/D+/D- to the breakout board 
 ![USB](https://github.com/mean00/lnDSO150/blob/master/wiki/usb2.png)
+
+/!\ The ground link is missing on that pic /!\
