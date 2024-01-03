@@ -8,6 +8,8 @@ Give the path to the toolchain
 
 ## 2- Build options
 
+**Make sure to add -DUSE_NO_DEFAULT=1 to disable the default and specify your own option**
+
 - USE_SMALLFOOTPRINT : built to fit in 64k. that will remove bootloader, USB and fancy graphics
 - USE_FNIRSI_BUTTON  : Use the pin layout of the FNIRSI style clone, they differ slightly
 - USE_GD32F3         : Build for GD32F303 
