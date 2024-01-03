@@ -20,7 +20,7 @@ The default is USE_USB, which is fine for original DSO150.
 
 For the FINRSI clone, use:
 
-`cmake -DUSE_FNIRSI_BUTTON=True -DUSE_SMALLFOOTPRINT=True ..` 
+`cmake -DUSE_NO_DEFAULT=1 -DUSE_FNIRSI_BUTTON=True -DUSE_SMALLFOOTPRINT=True ..` 
 
 
 ## 3- Fine tune  mcuSelect.cmake
@@ -36,7 +36,7 @@ For example :
 
 ## 4- build
 
-        mkdir build && cd build && cmake .. && make
+        mkdir build && cd build && cmake -DUSE_NO_DEFAULT=1 .. && make
 
 The result will be : 
 - an elf file with the name along lnDSO_M3_mod_hstep_72M.elf
