@@ -19,6 +19,6 @@ If it was by mistake, just reboot the unit.
 
 You can now update or reflash the product using dfu-util for example
 
-` dfu-util -d 1d50:6021  -s 0x08002000:leave -D xxxxx.bin `
+` dfu-util -d 1d50:6060  -s 0x08002000:leave -D xxxxx.bin `
 
 Ignore the dfu-util error at the end, then reboot the unit.
