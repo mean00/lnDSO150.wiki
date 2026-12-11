@@ -20,6 +20,10 @@ Connect the rotary encoder to PB14/PB15 (if it is inverted, you can swap it late
 **Warning**
 If you use the small PCB to hold the rotary encoder, the pins to connect are the Two on the **left**.
 
+## If you have the riser PCB
+
+Just cut the 2 pins under the riser PCB and do as above
+
 ## Reverting
 Disconnect PB14/PB15, put back R5 and R6 (1KOhm resistors)
 
