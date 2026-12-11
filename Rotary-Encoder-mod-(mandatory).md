@@ -20,6 +20,9 @@ Connect the rotary encoder to PB14/PB15 (if it is inverted, you can swap it late
 **Warning**
 If you use the small PCB to hold the rotary encoder, the pins to connect are the Two on the **left**.
 
+## Alternatively
+
+Remove R5 & R6 and just solder on the south side of R5 & R6
 
 
 ## Reverting
