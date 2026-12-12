@@ -45,7 +45,7 @@ Fetch the 2 binaries for you (probably stm32f1 bootloader and app) then :
 
 ## Full tuto for the FNIRSI + stlink
 
-[https://note.com/lua8556/n/nb40468474e4f?hl=en](Tutorial)
+ https://note.com/lua8556/n/nb40468474e4f?hl=en .
 
 ## Reverting to vanilla/stock formware (STLink v2)
 Download firmware from jyetech and unzip it
